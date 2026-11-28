@@ -106,7 +106,7 @@ By connecting workshops, resources and event archives, the website encourages st
 
 ### Mobile Experience
 
-![Mobile Experience](screenshots/mobile.png)
+![Mobile Experience](screenshots/mobile.jpeg)
 
 ## Technologies Used
 
